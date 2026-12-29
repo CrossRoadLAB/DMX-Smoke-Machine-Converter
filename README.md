@@ -208,7 +208,6 @@ The codes use `rc-switch` protocol 1 with a length of 32 bits. To read them from
 | :--- | :--- |
 | [`PCB/PCB_Smoke-machine-DMX-converter.zip`](PCB/PCB_Smoke-machine-DMX-converter.zip) | Gerber and drill files |
 | [`PCB/Smoke-machine-DMX-converter.csv`](PCB/Smoke-machine-DMX-converter.csv) | Bill of materials |
-| [`docs/3d/Smoke_Machine_DMX_Converter.glb`](docs/3d/Smoke_Machine_DMX_Converter.glb) | 3D model |
 
 The board has two layers and measures 50.3 × 66 mm.
 
